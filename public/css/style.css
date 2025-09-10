@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #f9f9f9;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+form input,
+button {
+    margin: 5px 0;
+    padding: 8px;
+    width: 100%;
+}
+
+button {
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    display: block;
+    margin: 5px 0;
+}
