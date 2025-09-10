@@ -1,1 +1,1 @@
-# Raw-PHP-Vanilla-JS
+# Study project
