@@ -1,1 +1,1 @@
-# Study project
+# Study project in plain PHP
